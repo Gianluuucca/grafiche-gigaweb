@@ -15,6 +15,58 @@ export type ArticoloReel = {
 
 export const ARTICOLI: ArticoloReel[] = [
   {
+    id: 50747,
+    categoria: "News AI · Siti Web",
+    titolo: "Android 18 debutta in beta",
+    evidenza: ["Android", "18"],
+    punti: [
+      { segno: "ok", testo: "Google ha rilasciato la prima beta" },
+      { segno: "ok", testo: "Serve a scovare i problemi prima" },
+      { segno: "dubbio", testo: "Novità e data finale: non ancora note" },
+    ],
+    immagine: "news/50747.jpg",
+    link: "gigawebagency.it",
+  },
+  {
+    id: 50740,
+    categoria: "Big Tech · Sicurezza",
+    titolo: "False app Meta rubano account Facebook",
+    evidenza: ["False", "app", "rubano"],
+    punti: [
+      { segno: "ok", testo: "Si spacciavano per app di Meta" },
+      { segno: "ok", testo: "Lo scopo: prendersi i profili" },
+      { segno: "dubbio", testo: "Un nome famoso non basta: verifica" },
+    ],
+    immagine: "news/50740.jpg",
+    link: "gigawebagency.it",
+  },
+  {
+    id: 50735,
+    categoria: "News AI · Società",
+    titolo: "Londra scende in piazza contro i rischi dell'IA",
+    evidenza: ["rischi", "dell'IA"],
+    punti: [
+      { segno: "ok", testo: "Corteo a Londra, riportato da Sky TG24" },
+      { segno: "ok", testo: "Al centro: lavoro, dati, decisioni" },
+      { segno: "dubbio", testo: "Richieste precise: non riportate" },
+    ],
+    immagine: "news/50735.jpg",
+    link: "gigawebagency.it",
+  },
+  {
+    id: 50730,
+    categoria: "Guida · Google",
+    titolo: "Search Console: guarda il tuo sito come Google",
+    evidenza: ["Search", "Console"],
+    punti: [
+      { segno: "ok", testo: "Gratis: pagine indicizzate e ricerche" },
+      { segno: "ok", testo: "Segnala errori e problemi su mobile" },
+      { segno: "dubbio", testo: "Non ti fa salire in classifica da sola" },
+    ],
+    immagine: "news/50730.webp",
+    link: "gigawebagency.it",
+  },
+  {
     id: 50706,
     categoria: "News AI · Sicurezza",
     titolo: "Anthropic e OpenAI confermano falle nella crittografia",
