@@ -53,15 +53,20 @@ const Sfondo: React.FC<{ immagine: string }> = ({ immagine }) => {
     extrapolateRight: "clamp",
   });
   return (
-    <AbsoluteFill style={{ backgroundColor: FONDO, overflow: "hidden" }}>
+    <AbsoluteFill
+      style={{ backgroundColor: FONDO, overflow: "hidden", justifyContent: "center", alignItems: "center" }}
+    >
+      {/* Zoom fatto con la dimensione e non con scale(): con scale() Chrome a volte
+          ridisegna il livello a una risoluzione diversa e salta un fotogramma (sfarfallio). */}
       <Img
         src={staticFile(immagine)}
         style={{
-          position: "absolute",
-          height: "100%",
-          left: "50%",
-          top: 0,
-          transform: `translateX(-50%) scale(${zoom}) translateX(${interpolate(f, [0, FINE_NEWS], [3, -3])}%)`,
+          flexShrink: 0,
+          height: `${zoom * 100}%`,
+          width: "auto",
+          maxWidth: "none",
+          position: "relative",
+          left: `${interpolate(f, [0, FINE_NEWS], [3, -3]) * zoom}%`,
           filter: "saturate(1.1)",
         }}
       />
