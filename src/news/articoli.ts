@@ -15,6 +15,32 @@ export type ArticoloReel = {
 
 export const ARTICOLI: ArticoloReel[] = [
   {
+    id: 50807,
+    categoria: "News AI · Meta",
+    titolo: "Meta lancia Muse in Italia",
+    evidenza: ["Muse", "Italia"],
+    punti: [
+      { segno: "ok", testo: "Lavora al posto tuo" },
+      { segno: "ok", testo: "Posta, agenda e acquisti" },
+      { segno: "dubbio", testo: "Dati e permessi? Da capire" },
+    ],
+    immagine: "news/50807.webp",
+    link: "gigawebagency.it",
+  },
+  {
+    id: 50799,
+    categoria: "News AI · Anthropic",
+    titolo: "Claude down: cosa è successo",
+    evidenza: ["Claude", "down"],
+    punti: [
+      { segno: "ok", testo: "Disservizi su più modelli" },
+      { segno: "ok", testo: "Giù anche ChatGPT e Grok" },
+      { segno: "dubbio", testo: "Causa comune? Non provata" },
+    ],
+    immagine: "news/50799.webp",
+    link: "gigawebagency.it",
+  },
+  {
     id: 50797,
     categoria: "News AI · Fake news",
     titolo: "ChatGPT crea 33 prime pagine false su 36",
