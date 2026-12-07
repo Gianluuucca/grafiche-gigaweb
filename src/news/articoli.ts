@@ -15,6 +15,19 @@ export type ArticoloReel = {
 
 export const ARTICOLI: ArticoloReel[] = [
   {
+    id: 50828,
+    categoria: "Xiaomi · Debutto 10 dicembre",
+    titolo: "Xiaomi AI Glasses Pro: occhiali che girano in 4K",
+    evidenza: ["AI", "Glasses", "Pro:", "4K"],
+    punti: [
+      { segno: "ok", testo: "Video 4K stabilizzato, sensore più grande" },
+      { segno: "ok", testo: "Capiscono dove guardi: eye tracking" },
+      { segno: "dubbio", testo: "Prezzo e arrivo in Italia: non noti" },
+    ],
+    immagine: "news/50828.jpg",
+    link: "gigawebagency.it",
+  },
+  {
     id: 50826,
     categoria: "Big Tech · Nvidia",
     titolo: "Nvidia, indagine USA su Alice Huang",
