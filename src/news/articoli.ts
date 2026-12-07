@@ -15,6 +15,19 @@ export type ArticoloReel = {
 
 export const ARTICOLI: ArticoloReel[] = [
   {
+    id: 50826,
+    categoria: "Big Tech · Nvidia",
+    titolo: "Nvidia, indagine USA su Alice Huang",
+    evidenza: ["Nvidia,", "indagine"],
+    punti: [
+      { segno: "ok", testo: "Governo USA e FBI stanno indagando" },
+      { segno: "ok", testo: "Il titolo Nvidia scende ancora in Borsa" },
+      { segno: "dubbio", testo: "Cosa le si contesta: da accertare" },
+    ],
+    immagine: "news/50826.webp",
+    link: "gigawebagency.it",
+  },
+  {
     id: 50747,
     categoria: "News AI · Siti Web",
     titolo: "Android 18 debutta in beta",
