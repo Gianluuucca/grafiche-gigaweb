@@ -40,4 +40,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50625.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50807,
+    categoria: "News AI · Big Tech",
+    titolo: "Meta lancia Muse in Italia: l'agente AI che agisce",
+    evidenza: ["Muse", "agente", "AI"],
+    punti: [
+      { segno: "ok", testo: "Lavora su un computer nel cloud" },
+      { segno: "ok", testo: "Posta, appuntamenti e acquisti" },
+      { segno: "dubbio", testo: "Dati e controlli: da chiarire" },
+    ],
+    immagine: "news/50807.webp",
+    link: "gigawebagency.it",
+  },
 ];
