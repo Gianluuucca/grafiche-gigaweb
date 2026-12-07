@@ -15,6 +15,19 @@ export type ArticoloReel = {
 
 export const ARTICOLI: ArticoloReel[] = [
   {
+    id: 50797,
+    categoria: "News AI · Fake news",
+    titolo: "ChatGPT crea 33 prime pagine false su 36",
+    evidenza: ["33", "false"],
+    punti: [
+      { segno: "ok", testo: "Giornali veri, notizie false" },
+      { segno: "ok", testo: "Lo ha verificato NewsGuard" },
+      { segno: "dubbio", testo: "Vale sempre? Solo 36 prove" },
+    ],
+    immagine: "news/50797.webp",
+    link: "gigawebagency.it",
+  },
+  {
     id: 50747,
     categoria: "News Tech · Google",
     titolo: "Android 18 in beta: arriva in anticipo",
