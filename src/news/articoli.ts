@@ -15,6 +15,19 @@ export type ArticoloReel = {
 
 export const ARTICOLI: ArticoloReel[] = [
   {
+    id: 50747,
+    categoria: "News Tech · Google",
+    titolo: "Android 18 in beta: arriva in anticipo",
+    evidenza: ["Android", "18", "anticipo"],
+    punti: [
+      { segno: "ok", testo: "Uscita mesi prima del solito" },
+      { segno: "ok", testo: "Si prova sui Pixel dal 7 in su" },
+      { segno: "dubbio", testo: "Novità? Per ora poche" },
+    ],
+    immagine: "news/50747.jpg",
+    link: "gigawebagency.it",
+  },
+  {
     id: 50706,
     categoria: "News AI · Sicurezza",
     titolo: "Anthropic e OpenAI confermano falle nella crittografia",
