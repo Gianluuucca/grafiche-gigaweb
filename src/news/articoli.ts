@@ -66,4 +66,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50826.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50872,
+    categoria: "News AI · Big Tech",
+    titolo: "Chip Nvidia verso la Cina: la rotta passa dall'Europa",
+    evidenza: ["Nvidia", "Cina", "Europa"],
+    punti: [
+      { segno: "ok", testo: "Acquisti segnalati in UK, Francia, Germania" },
+      { segno: "ok", testo: "Poi Hong Kong, poi Cina" },
+      { segno: "dubbio", testo: "Mercato nero: prezzi fino a +150%" },
+    ],
+    immagine: "news/50872.jpg",
+    link: "gigawebagency.it",
+  },
 ];
