@@ -53,4 +53,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50807.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50826,
+    categoria: "News AI · Big Tech",
+    titolo: "Nvidia, l'FBI indaga su Alice Huang",
+    evidenza: ["FBI", "Alice", "Huang"],
+    punti: [
+      { segno: "ok", testo: "Indagine su agente straniero" },
+      { segno: "ok", testo: "Il titolo Nvidia cala ancora" },
+      { segno: "dubbio", testo: "Accuse precise: non chiarite" },
+    ],
+    immagine: "news/50826.webp",
+    link: "gigawebagency.it",
+  },
 ];
