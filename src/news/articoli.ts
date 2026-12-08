@@ -53,4 +53,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50807.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50859,
+    categoria: "News AI · Regole",
+    titolo: "Anthropic risponde a OpenAI: tre obiezioni sul tetto all'IA",
+    evidenza: ["Anthropic", "OpenAI", "tetto"],
+    punti: [
+      { segno: "ok", testo: "Anthropic muove tre obiezioni" },
+      { segno: "ok", testo: "Entrambe puntano sulla sicurezza" },
+      { segno: "dubbio", testo: "Chi controlla le regole? Aperto" },
+    ],
+    immagine: "news/50859.webp",
+    link: "gigawebagency.it",
+  },
 ];
