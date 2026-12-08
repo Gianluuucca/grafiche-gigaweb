@@ -66,4 +66,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50826.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50870,
+    categoria: "News · Big Tech",
+    titolo: "UE: il cloud di Amazon e Microsoft sotto il DMA",
+    evidenza: ["cloud", "DMA"],
+    punti: [
+      { segno: "ok", testo: "Cloud di Amazon e Microsoft vigilato" },
+      { segno: "ok", testo: "Rientra nelle regole europee DMA" },
+      { segno: "dubbio", testo: "Obblighi e tempi: non chiariti" },
+    ],
+    immagine: "news/50870.jpg",
+    link: "gigawebagency.it",
+  },
 ];
