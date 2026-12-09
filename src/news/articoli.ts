@@ -79,4 +79,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50872.jpg",
     link: "gigawebagency.it",
   },
+  {
+    id: 50900,
+    categoria: "News AI · Copyright",
+    titolo: "Anthropic paga 8,6 milioni per i libri",
+    evidenza: ["Anthropic", "8,6", "milioni"],
+    punti: [
+      { segno: "ok", testo: "Accordo con l'editore di Harry Potter" },
+      { segno: "ok", testo: "Al centro: libri usati per addestrare l'IA" },
+      { segno: "dubbio", testo: "Termini completi: non chiari" },
+    ],
+    immagine: "news/50900.jpg",
+    link: "gigawebagency.it",
+  },
 ];
