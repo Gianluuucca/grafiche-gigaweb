@@ -79,4 +79,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50872.jpg",
     link: "gigawebagency.it",
   },
+  {
+    id: 50906,
+    categoria: "News AI · Apple",
+    titolo: "Apple HomeView apre a ChatGPT, Claude e Gemini?",
+    evidenza: ["HomeView", "ChatGPT", "Claude"],
+    punti: [
+      { segno: "ok", testo: "Indizio nella release candidate" },
+      { segno: "dubbio", testo: "Come funzionerà? Non chiarito" },
+      { segno: "dubbio", testo: "Tempi e dispositivi: da verificare" },
+    ],
+    immagine: "news/50906.webp",
+    link: "gigawebagency.it",
+  },
 ];
