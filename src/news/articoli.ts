@@ -92,4 +92,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50906.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50947,
+    categoria: "News AI · Meta",
+    titolo: "Meta lancia Muse in Italia con Lino Banfi",
+    evidenza: ["Muse", "Lino Banfi"],
+    punti: [
+      { segno: "ok", testo: "Presentato in Italia: confermato" },
+      { segno: "ok", testo: "Scena di «Vieni avanti cretino»" },
+      { segno: "dubbio", testo: "Funzioni di Muse: non dettagliate" },
+    ],
+    immagine: "news/50947.webp",
+    link: "gigawebagency.it",
+  },
 ];
