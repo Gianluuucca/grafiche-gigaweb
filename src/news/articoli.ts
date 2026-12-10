@@ -105,4 +105,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50967.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50992,
+    categoria: "News AI · Sicurezza",
+    titolo: "Crittografia: Claude chiude ai ricercatori",
+    evidenza: ["Claude", "chiude"],
+    punti: [
+      { segno: "ok", testo: "Anthropic limita Claude sulla crittografia" },
+      { segno: "ok", testo: "Google e OpenAI sospendono gli studi" },
+      { segno: "dubbio", testo: "Ricercatori in protesta: chi controlla?" },
+    ],
+    immagine: "news/50992.webp",
+    link: "gigawebagency.it",
+  },
 ];
