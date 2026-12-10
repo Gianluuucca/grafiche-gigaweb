@@ -92,4 +92,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50906.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50967,
+    categoria: "News AI · Big Tech",
+    titolo: "Meta perde in tribunale: stop agli annunci mirati",
+    evidenza: ["Meta", "stop"],
+    punti: [
+      { segno: "ok", testo: "Stop alla pubblicità mirata" },
+      { segno: "ok", testo: "Riguarda Facebook e Instagram" },
+      { segno: "dubbio", testo: "Impatto sulle aziende: da chiarire" },
+    ],
+    immagine: "news/50967.webp",
+    link: "gigawebagency.it",
+  },
 ];
