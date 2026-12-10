@@ -92,4 +92,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50906.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 50961,
+    categoria: "News AI · ChatGPT",
+    titolo: "ChatGPT unifica i limiti: protestano gli utenti",
+    evidenza: ["ChatGPT", "limiti"],
+    punti: [
+      { segno: "ok", testo: "Thinking, Work e Codex: quota condivisa" },
+      { segno: "ok", testo: "Instant resta fuori dal conteggio" },
+      { segno: "dubbio", testo: "Quote precise: ancora non chiarite" },
+    ],
+    immagine: "news/50961.webp",
+    link: "gigawebagency.it",
+  },
 ];
