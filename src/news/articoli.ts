@@ -144,4 +144,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51077.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51085,
+    categoria: "News AI · Previsioni",
+    titolo: "Anthropic: l'AI supererà l'uomo nel 2028?",
+    evidenza: ["2028", "supererà"],
+    punti: [
+      { segno: "ok", testo: "Previsione attribuita ad Anthropic" },
+      { segno: "ok", testo: "Dipende da cosa si misura" },
+      { segno: "dubbio", testo: "È una stima, non una certezza" },
+    ],
+    immagine: "news/51085.webp",
+    link: "gigawebagency.it",
+  },
 ];
