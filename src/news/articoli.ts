@@ -131,4 +131,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51017.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51077,
+    categoria: "News AI · Sicurezza",
+    titolo: "Neuralese: le AI parlano in codice?",
+    evidenza: ["Neuralese", "codice"],
+    punti: [
+      { segno: "ok", testo: "Agenti AI si scambiano dati tra loro" },
+      { segno: "ok", testo: "Microsoft chiede più controllo" },
+      { segno: "dubbio", testo: "Nessuna prova di agenti fuori controllo" },
+    ],
+    immagine: "news/51077.webp",
+    link: "gigawebagency.it",
+  },
 ];
