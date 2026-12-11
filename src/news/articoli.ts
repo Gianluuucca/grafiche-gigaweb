@@ -118,4 +118,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/50992.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51017,
+    categoria: "News AI · ChatGPT",
+    titolo: "ChatGPT: una sola quota per tutto",
+    evidenza: ["ChatGPT", "quota"],
+    punti: [
+      { segno: "ok", testo: "Da dicembre quota unica per Codex" },
+      { segno: "ok", testo: "Vale per Plus, Pro e Business" },
+      { segno: "dubbio", testo: "Limiti precisi: OpenAI non li dice" },
+    ],
+    immagine: "news/51017.webp",
+    link: "gigawebagency.it",
+  },
 ];
