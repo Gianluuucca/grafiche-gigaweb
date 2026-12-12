@@ -170,4 +170,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51128.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51104,
+    categoria: "News AI · Sicurezza",
+    titolo: "Passaporti nel mirino: c'è anche Altman",
+    evidenza: ["Passaporti", "Altman"],
+    punti: [
+      { segno: "ok", testo: "Attacco a passaporti e dati personali" },
+      { segno: "ok", testo: "Tra i nomi citati, Sam Altman" },
+      { segno: "dubbio", testo: "Altman colpito? Non confermato" },
+    ],
+    immagine: "news/51104.webp",
+    link: "gigawebagency.it",
+  },
 ];
