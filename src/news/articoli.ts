@@ -157,4 +157,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51106.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51128,
+    categoria: "News AI · OpenAI",
+    titolo: "GPT-6.3 Astra: più uso, 24 ore autonomo",
+    evidenza: ["GPT-6.3", "24 ore"],
+    punti: [
+      { segno: "ok", testo: "Quote d'uso triplicate" },
+      { segno: "ok", testo: "Autonomo fino a 24 ore" },
+      { segno: "dubbio", testo: "Quali piani? Non è chiarito" },
+    ],
+    immagine: "news/51128.webp",
+    link: "gigawebagency.it",
+  },
 ];
