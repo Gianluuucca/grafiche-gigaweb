@@ -144,4 +144,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51077.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51106,
+    categoria: "News AI · OpenAI",
+    titolo: "OpenAI: Brockman dopo Altman?",
+    evidenza: ["Brockman", "Altman"],
+    punti: [
+      { segno: "ok", testo: "Forbes lo cita tra i possibili successori" },
+      { segno: "ok", testo: "Brockman è cofondatore e presidente" },
+      { segno: "dubbio", testo: "Nessun annuncio ufficiale di OpenAI" },
+    ],
+    immagine: "news/51106.webp",
+    link: "gigawebagency.it",
+  },
 ];
