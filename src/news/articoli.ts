@@ -209,4 +209,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51159.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51207,
+    categoria: "News AI · Salute",
+    titolo: "ChatGPT nota uno strano modo di scrivere",
+    evidenza: ["strano", "scrivere"],
+    punti: [
+      { segno: "ok", testo: "Gli suggerisce di chiedere aiuto" },
+      { segno: "ok", testo: "Non è una diagnosi di ictus" },
+      { segno: "dubbio", testo: "Esito del caso non chiarito" },
+    ],
+    immagine: "news/51207.webp",
+    link: "gigawebagency.it",
+  },
 ];
