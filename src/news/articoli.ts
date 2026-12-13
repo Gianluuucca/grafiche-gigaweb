@@ -196,4 +196,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51169.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51159,
+    categoria: "News AI · OpenAI",
+    titolo: "ChatGPT ora capisce audio e video",
+    evidenza: ["audio", "video"],
+    punti: [
+      { segno: "ok", testo: "Nuovo GPT-6.3 Astra di OpenAI" },
+      { segno: "ok", testo: "Limiti triplicati per Plus e Pro" },
+      { segno: "dubbio", testo: "Rollout graduale: non per tutti subito" },
+    ],
+    immagine: "news/51159.webp",
+    link: "gigawebagency.it",
+  },
 ];
