@@ -183,4 +183,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51104.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51169,
+    categoria: "News AI · Anthropic",
+    titolo: "Anthropic: l'IA batterà l'uomo entro il 2028?",
+    evidenza: ["Anthropic", "2028"],
+    punti: [
+      { segno: "ok", testo: "Previsione dei ricercatori Anthropic" },
+      { segno: "ok", testo: "Parlano di pochi anni al massimo" },
+      { segno: "dubbio", testo: "Superare l'uomo in tutto? Solo ipotesi" },
+    ],
+    immagine: "news/51169.webp",
+    link: "gigawebagency.it",
+  },
 ];
