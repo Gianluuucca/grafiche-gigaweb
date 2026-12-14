@@ -222,4 +222,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51207.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51294,
+    categoria: "News AI · Anthropic",
+    titolo: "Amodei: non capiamo fino in fondo la nostra IA",
+    evidenza: ["capiamo", "IA"],
+    punti: [
+      { segno: "ok", testo: "Lo dice il CEO di Anthropic" },
+      { segno: "ok", testo: "Non significa IA fuori controllo" },
+      { segno: "dubbio", testo: "Cambiamenti ai prodotti: non annunciati" },
+    ],
+    immagine: "news/51294.webp",
+    link: "gigawebagency.it",
+  },
 ];
