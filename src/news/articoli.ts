@@ -196,4 +196,17 @@ export const ARTICOLI: ArticoloReel[] = [
     immagine: "news/51169.webp",
     link: "gigawebagency.it",
   },
+  {
+    id: 51300,
+    categoria: "News AI · Giustizia",
+    titolo: "Giudice a processo per le sentenze con ChatGPT",
+    evidenza: ["Giudice", "ChatGPT"],
+    punti: [
+      { segno: "ok", testo: "Processo per l'uso di ChatGPT" },
+      { segno: "ok", testo: "Accusa: «negligenza non scusabile»" },
+      { segno: "dubbio", testo: "Colpa accertata? Non ancora" },
+    ],
+    immagine: "news/51300.webp",
+    link: "gigawebagency.it",
+  },
 ];
